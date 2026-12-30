@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import Card from '../components/Card.astro';
-import profile from '../data/profile.json';
 
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
 const usedTags = new Set(projects.flatMap((p) => p.data.tags));
@@ -13,7 +12,7 @@ const tags = (await getCollection('tags'))
 <Layout current="home">
     <section class="hello">
         <div class="container">
-            <div class="avatar" aria-hidden="true">{profile.initial}</div>
+            <img class="avatar" src="/assets/profile/will.webp" alt="Illustration of Will" width="64" height="64">
             <div>
                 <h1>Hi, I'm Will.</h1>
                 <p>I enjoy learning new skills and solving problems.</p>
