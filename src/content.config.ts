@@ -20,5 +20,6 @@ const card = z.object({
 export const collections = {
     projects: defineCollection({ loader: glob({ pattern: '*.md', base: './src/content/projects' }), schema: card }),
     prints: defineCollection({ loader: glob({ pattern: '*.md', base: './src/content/prints' }), schema: card }),
+    mcp: defineCollection({ loader: glob({ pattern: '*.md', base: './src/content/mcp' }), schema: card }),
     tags: defineCollection({ loader: file('./src/content/tags.yaml'), schema: z.object({ title: z.string() }) }),
 };

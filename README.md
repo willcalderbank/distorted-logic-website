@@ -7,6 +7,7 @@ Static site for `distortedlogic.co.uk`, built with Astro and served by nginx on 
 - Home and About copy: `src/pages/index.astro`, `src/pages/about.astro`
 - Project cards: one markdown file each in `src/content/projects/`
 - 3D print cards: one markdown file each in `src/content/prints/`
+- MCP server cards: one markdown file each in `src/content/mcp/`
 - Tags: `src/content/tags.yaml`
 - Email and social links: `src/data/profile.json`
 - Styles and scripts: `public/css/site.css`, `public/js/site.js`

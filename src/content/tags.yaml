@@ -1,5 +1,7 @@
 3d-printing:
   title: '3D printing'
+ai:
+  title: AI
 flutter:
   title: Flutter
 mobile:

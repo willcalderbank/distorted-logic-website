@@ -3,7 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 import { getEntries } from 'astro:content';
 
 interface Props {
-    entry: CollectionEntry<'projects'> | CollectionEntry<'prints'>;
+    entry: CollectionEntry<'projects'> | CollectionEntry<'prints'> | CollectionEntry<'mcp'>;
 }
 
 const { entry } = Astro.props;

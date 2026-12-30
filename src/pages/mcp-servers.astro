@@ -1,0 +1,25 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import Card from '../components/Card.astro';
+
+const servers = (await getCollection('mcp')).sort((a, b) => a.data.order - b.data.order);
+---
+<Layout title="MCP servers">
+    <section class="hello">
+        <div class="container">
+            <div>
+                <h1>MCP servers</h1>
+                <p>Small servers that give Claude new tools. MCP is the open standard that AI apps use to connect to them. All of them are open source, so you can host your own.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects-section">
+        <div class="container">
+            <div class="projects" data-projects>
+                {servers.map((entry) => <Card entry={entry} />)}
+            </div>
+        </div>
+    </section>
+</Layout>
